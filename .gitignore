@@ -1,0 +1,32 @@
+# Binaries & build artifacts
+build/
+dist/
+*.wasm
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Cloudflare Wrangler
+.wrangler/
+.dev.vars
+.dev.vars.*
+wrangler.local.toml
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Node / Tailwind CLI
+node_modules/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
