@@ -100,3 +100,9 @@ npx wrangler deploy --dry-run
 2. Mantener handlers HTMX delgados: validar input → llamar servicio de dominio → renderizar fragmento `templ` (para `HX-Request: true`) o página completa (para navegación directa).
 3. Todo cambio en lógica de negocio (especialmente recurrencia de turnos, cifrado y finanzas) debe incluir tests en `go test ./...`.
 4. Nunca commitear secretos, `.dev.vars`, credenciales OAuth ni claves de cifrado.
+
+---
+
+## 7. GitHub y Flujo Git
+- **Usuario de GitHub:** `develpudu`
+- **Herramienta CLI:** Utilizar **GitHub CLI (`gh`)** para crear el repositorio remoto, gestionar PRs, issues, releases y secretos de acciones cuando corresponda.
